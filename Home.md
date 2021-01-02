@@ -1,12 +1,12 @@
 # SAVIORX
 
-**Story :**  
+## Story :   
 Setelah kehilangan keluarga dan orang tercinta di tangan para monster, X bersumpah untuk membalas dendam dan membasmi semua monster yang menginvasi planetnya
 
-**Goals :**  
+## Goals :   
 Membunuh monster sampai ke tempat tujuan
 
-**Rules :**
+## Rules :  
 * Player dapat bergerak ke kiri, kanan, dan melompat
 * Menembak peluru kearah player menghadap
 * Monster terbunuh apabila terkena peluru
@@ -14,12 +14,12 @@ Membunuh monster sampai ke tempat tujuan
 
 Stage berakhir saat player sampai ke tempat tujuan (sukses) atau mati karena monster maupun jatuh ke jurang (fail).
 
-**Technology :**  
+## Technology :  
 Game Engine : Unity 2019.4.13f1 (64-bit)  
 Assets: Warped Caves (Unity Assets Store)   
 Other: Tiled Map Editor (Free Level Editor) 
 
-**Pembagian Tugas :**
+## Pembagian Tugas :  
 | Nama                  | NIM       | Role          |  
 |-----------------------|-----------|---------------|
 | Feby Ardiansyah       |           | Game Designer | 
