@@ -19,9 +19,12 @@ Game Engine : Unity 2019.4.13f1 (64-bit)
 Assets: Warped Caves (Unity Assets Store)   
 Other: Tiled Map Editor (Free Level Editor) 
 
+## Screenshot Gameplay
+| | |
+
 ## Pembagian Tugas :  
 | Nama                  | NIM       | Role          |  
 |-----------------------|-----------|---------------|
-| Feby Ardiansyah       |           | Game Designer | 
-| Abbas Zabier Mohammad |           | Programmer    |  
+| Feby Ardiansyah       | G64180059 | Game Designer | 
+| Abbas Zabier Mohammad | G64180018 | Programmer    |  
 | Linggar Asmara        | G64180099 | Game Artist   |
